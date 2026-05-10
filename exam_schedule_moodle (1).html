@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>برنامج الامتحانات النهائية — الفصل الثاني 2025/2026</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap');
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Tajawal',sans-serif;background:#f4f9f7;color:#1a2e27;direction:rtl}
+  .page{max-width:900px;margin:0 auto;padding:24px 16px 48px}
+
+  /* Header */
+  .header{text-align:center;padding:28px 20px 20px;background:#fff;border-radius:16px;border:1px solid #d0ede3;margin-bottom:20px}
+  .logo-row{display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:6px}
+  .logo-icon{width:40px;height:40px;background:#16a37f;border-radius:10px;display:flex;align-items:center;justify-content:center}
+  .logo-icon svg{width:22px;height:22px;fill:#fff}
+  .college-name{font-size:22px;font-weight:700;color:#0f6e56}
+  .subtitle{font-size:13px;color:#6b8f80;margin-top:4px}
+
+  /* Stats */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:20px}
+  .stat{background:#fff;border:1px solid #d0ede3;border-radius:12px;padding:14px;text-align:center}
+  .stat-num{font-size:20px;font-weight:700;color:#16a37f}
+  .stat-label{font-size:11px;color:#6b8f80;margin-top:3px}
+
+  /* Legend */
+  .legend{display:flex;gap:16px;align-items:center;margin-bottom:16px;padding:10px 14px;background:#fff;border-radius:10px;border:1px solid #d0ede3;flex-wrap:wrap}
+  .legend-title{font-size:12px;color:#6b8f80;font-weight:500}
+  .legend-item{display:flex;align-items:center;gap:6px;font-size:12px;color:#3a5a4e}
+  .dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+  .dot-s1{background:#16a37f}
+  .dot-s2{background:#378add}
+
+  /* Day group */
+  .day-group{margin-bottom:12px}
+  .day-header{display:flex;align-items:center;gap:10px;padding:9px 14px;background:#e8f7f1;border-radius:10px 10px 0 0;border:1px solid #c0e6d5;border-bottom:none}
+  .day-name{font-size:14px;font-weight:700;color:#0f6e56}
+  .day-date{font-size:12px;color:#6b8f80;margin-right:auto}
+  .day-count{font-size:11px;background:#16a37f;color:#fff;padding:2px 9px;border-radius:20px;font-weight:500}
+
+  /* Table */
+  table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #c0e6d5;border-radius:0 0 10px 10px;overflow:hidden}
+  th{background:#f0faf5;font-size:12px;font-weight:700;color:#0f6e56;padding:8px 14px;border-bottom:1px solid #c0e6d5;text-align:right}
+  td{padding:9px 14px;font-size:13px;border-bottom:1px solid #eaf5ef;vertical-align:middle}
+  tr:last-child td{border-bottom:none}
+  tr:hover td{background:#f7fdf9}
+
+  /* Session badge */
+  .s1{display:inline-flex;align-items:center;gap:5px;background:#e1f5ee;color:#0f6e56;border-radius:20px;padding:3px 10px;font-size:11px;font-weight:700;white-space:nowrap}
+  .s2{display:inline-flex;align-items:center;gap:5px;background:#e6f1fb;color:#185fa5;border-radius:20px;padding:3px 10px;font-size:11px;font-weight:700;white-space:nowrap}
+  .s1::before,.s2::before{content:'';width:7px;height:7px;border-radius:50%;flex-shrink:0}
+  .s1::before{background:#16a37f}
+  .s2::before{background:#378add}
+
+  /* Time */
+  .time{font-size:12px;color:#185fa5;font-weight:500;direction:ltr;text-align:center;background:#f0f6ff;padding:3px 8px;border-radius:6px;display:inline-block}
+
+  /* Code */
+  .code{font-size:11px;color:#6b8f80;background:#f4f9f7;padding:2px 7px;border-radius:5px}
+
+  /* Footer */
+  .footer{text-align:center;margin-top:24px;font-size:12px;color:#9ab5ab}
+
+  @media(max-width:600px){
+    .stats{grid-template-columns:repeat(2,1fr)}
+    th:nth-child(2),td:nth-child(2){display:none}
+    .time{font-size:11px;padding:2px 5px}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+<div class="header">
+  <div class="logo-row">
+    <div class="logo-icon"><svg viewBox="0 0 24 24"><path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3zM5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z"/></svg></div>
+    <span class="college-name">الكلية الذكية الجامعية</span>
+  </div>
+  <div class="subtitle">برنامج الامتحانات النهائية — الفصل الدراسي الثاني 2025/2026</div>
+</div>
+
+<div class="stats">
+  <div class="stat"><div class="stat-num">181</div><div class="stat-label">إجمالي المساقات</div></div>
+  <div class="stat"><div class="stat-num">15</div><div class="stat-label">أيام الامتحانات</div></div>
+  <div class="stat"><div class="stat-num">14 مايو</div><div class="stat-label">بداية الامتحانات</div></div>
+  <div class="stat"><div class="stat-num">4 يونيو</div><div class="stat-label">نهاية الامتحانات</div></div>
+</div>
+
+<div class="legend">
+  <span class="legend-title">دليل الجلسات:</span>
+  <span class="legend-item"><span class="dot dot-s1"></span> الجلسة الأولى: 9:30 — 11:30</span>
+  <span class="legend-item"><span class="dot dot-s2"></span> الجلسة الثانية: 12:00 — 14:00</span>
+</div>
+
+<!-- 14/05/2026 الخميس -->
+<div class="day-group">
+  <div class="day-header"><span class="day-name">الخميس</span><span class="day-date">14/05/2026</span><span class="day-count">1 مساق</span></div>
+  <table><tr><th>المساق</th><th>رقم المساق</th><th>الوقت</th><th>الجلسة</th></tr>
+  <tr><td>أخلاقيات المهنة والسلامة العامة والمهنية</td><td><span class="code">100204</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  </table>
+</div>
+
+<!-- 16/05/2026 السبت -->
+<div class="day-group">
+  <div class="day-header"><span class="day-name">السبت</span><span class="day-date">16/05/2026</span><span class="day-count">3 مساقات</span></div>
+  <table><tr><th>المساق</th><th>رقم المساق</th><th>الوقت</th><th>الجلسة</th></tr>
+  <tr><td>دراسات في الفكر العربي والإسلامي</td><td><span class="code">100200</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>القضية الفلسطينية</td><td><span class="code">510104</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>قانون البينات</td><td><span class="code">145210</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  </table>
+</div>
+
+<!-- 17/05/2026 الأحد -->
+<div class="day-group">
+  <div class="day-header"><span class="day-name">الأحد</span><span class="day-date">17/05/2026</span><span class="day-count">21 مساقاً</span></div>
+  <table><tr><th>المساق</th><th>رقم المساق</th><th>الوقت</th><th>الجلسة</th></tr>
+  <tr><td>أساسيات التشفير</td><td><span class="code">141108</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>نظم الاتصالات</td><td><span class="code">141201</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>سلوك المستهلك عبر الانترنت</td><td><span class="code">143102</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>إدارة الموارد البشرية</td><td><span class="code">143207</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>كفاءة وترشيد استهلاك الطاقة</td><td><span class="code">131225</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>تقنيات حديثة في علم الجلد التجميلي 1</td><td><span class="code">111104</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>كيماويات الشعر 1</td><td><span class="code">110120</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>مقدمة في المهن الهندسية</td><td><span class="code">124100</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>تاريخ الرسوم المتحركة وتصميم الشخصيا</td><td><span class="code">421106</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>أساسيات الإدارة المالية</td><td><span class="code">137104</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>التحليل المالي باستخدام الحاسوب</td><td><span class="code">137212</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>الفيلم الوثائقي</td><td><span class="code">138102</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>فن الكتابة والتعبير في اللغة الانجليزية</td><td><span class="code">144100</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>صحة نفسية نظري</td><td><span class="code">171212</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>مناهج البحث العلمي</td><td><span class="code">145108</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>مختبر التمديدات الكهربائية</td><td><span class="code">131111</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>مقدمة في الوسائط المتعددة</td><td><span class="code">134208</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>تاريخ الفن</td><td><span class="code">134106</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>إعداد الباترونات وأسس تعديلها</td><td><span class="code">113114</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>إنتاج المعجنات والمخبوزات</td><td><span class="code">120206</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>إنتاج طعام 4</td><td><span class="code">120208</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>عمارة وهيكلة الحاسب</td><td><span class="code">142212</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>إنتاج البرامج التلفزيونية والإذاعية</td><td><span class="code">138210</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>تمريض جراحة وباطني 1 نظري</td><td><span class="code">171213</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>علم الحركة (الميكانيكا الحيوية)</td><td><span class="code">172209</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>محاسبة متوسطة (2)</td><td><span class="code">420206</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>مبادئ الاقتصاد الجزئي</td><td><span class="code">410102</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>التصميم الرقمي</td><td><span class="code">421319</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>الاتصال التسويقي المتكامل</td><td><span class="code">143204</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  </table>
+</div>
+
+<!-- 18/05/2026 الاثنين -->
+<div class="day-group">
+  <div class="day-header"><span class="day-name">الاثنين</span><span class="day-date">18/05/2026</span><span class="day-count">15 مساقاً</span></div>
+  <table><tr><th>المساق</th><th>رقم المساق</th><th>الوقت</th><th>الجلسة</th></tr>
+  <tr><td>دراسات قانونية مختارة</td><td><span class="code">145215</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>مشغل الطاقة الشمسية</td><td><span class="code">131107</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>أحياء دقيقة</td><td><span class="code">172100</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>أحياء دقيقة</td><td><span class="code">171100</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>برتوكلات علاج البشرة 1</td><td><span class="code">111205</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>تقنيات المكياج</td><td><span class="code">110213</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>خدمة الطعام والشراب 2</td><td><span class="code">120104</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>المخططات التنفيذية للديكور</td><td><span class="code">124209</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>اللغة الانجليزية للسينما والتلفزيون</td><td><span class="code">138208</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>مونتاج متقدم</td><td><span class="code">138110</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>إنتاج طعام 2</td><td><span class="code">120106</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>مهارات حياتية</td><td><span class="code">100102</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>القانون الدستوري</td><td><span class="code">145110</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  </table>
+</div>
+
+<!-- 19/05/2026 الثلاثاء -->
+<div class="day-group">
+  <div class="day-header"><span class="day-name">الثلاثاء</span><span class="day-date">19/05/2026</span><span class="day-count">21 مساقاً</span></div>
+  <table><tr><th>المساق</th><th>رقم المساق</th><th>الوقت</th><th>الجلسة</th></tr>
+  <tr><td>العناية باليدين والقدمين 1</td><td><span class="code">110101</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>التجارة الإلكترونية</td><td><span class="code">143100</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>مختبر إلكترونيات 1</td><td><span class="code">131104</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>تصفيف الشعر وتسريحه</td><td><span class="code">110222</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>تكييف وتمديدات صحية</td><td><span class="code">124212</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>تصميم بالحاسوب 2</td><td><span class="code">134102</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>القانون الإداري</td><td><span class="code">145209</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>تصميم وتسويق مجموعة أزياء</td><td><span class="code">113102</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>الترجمة والتدقيق اللغوي 1</td><td><span class="code">144102</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>محاسبة المنشآت المالية</td><td><span class="code">420201</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>إعداد البرامج وصناعة المحتوى</td><td><span class="code">138202</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>مبادئ المحاسبة (2)</td><td><span class="code">420102</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>مبادئ المحاسبة 2</td><td><span class="code">137102</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>محاسبة شركات</td><td><span class="code">137210</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>التشريح الفني</td><td><span class="code">421108</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>الفيزياء الطبية</td><td><span class="code">171700</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>نظم المعلومات التسويقية</td><td><span class="code">143114</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>تصوير الفيديو وفن الإضاءة</td><td><span class="code">138206</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>رسم الباترونات الأساسية بالحاسوب</td><td><span class="code">113209</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>تمريض صحة مجتمع نظري</td><td><span class="code">171110</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>لغة انجليزية تقنية 2</td><td><span class="code">131217</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>قانون الأحوال الشخصية</td><td><span class="code">145112</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  </table>
+</div>
+
+<!-- 20/05/2026 الأربعاء -->
+<div class="day-group">
+  <div class="day-header"><span class="day-name">الأربعاء</span><span class="day-date">20/05/2026</span><span class="day-count">13 مساقاً</span></div>
+  <table><tr><th>المساق</th><th>رقم المساق</th><th>الوقت</th><th>الجلسة</th></tr>
+  <tr><td>التصميم الجرافيكي ومعالجة الصور</td><td><span class="code">138204</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>قانون العمل</td><td><span class="code">145106</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>كيمياء مستحضرات التجميل</td><td><span class="code">110110</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>التصوير بالزيت</td><td><span class="code">421305</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>التمديدات الكهربائية</td><td><span class="code">131118</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>مبادئ العلاقات العامة في المؤسسات</td><td><span class="code">144207</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>الأنظمة المضمنة</td><td><span class="code">142208</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>أساسيات التغذية</td><td><span class="code">120108</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>أساسيات تمريض 2 نظري</td><td><span class="code">171114</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>تطبيقات الحاسوب في الطاقة المتجددة</td><td><span class="code">131222</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>مهارات في اللغة العربية 2</td><td><span class="code">510102</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>اللغة العربية</td><td><span class="code">100101</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>نماذج التصميم الداخلي</td><td><span class="code">124210</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  </table>
+</div>
+
+<!-- 21/05/2026 الخميس -->
+<div class="day-group">
+  <div class="day-header"><span class="day-name">الخميس</span><span class="day-date">21/05/2026</span><span class="day-count">20 مساقاً</span></div>
+  <table><tr><th>المساق</th><th>رقم المساق</th><th>الوقت</th><th>الجلسة</th></tr>
+  <tr><td>أنظمة تخزين الطاقة</td><td><span class="code">131227</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>تايبوغرافي</td><td><span class="code">134110</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>الرسم المعماري بواسطة الحاسوب</td><td><span class="code">124102</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>إسعافات أولية</td><td><span class="code">110107</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>تقنيات الدعم الفني</td><td><span class="code">141208</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>إدارة أنظمة تشغيل</td><td><span class="code">141204</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>الإدارة الاستراتيجية للتسويق الرقمي</td><td><span class="code">143200</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>العناية بالبشرة 1</td><td><span class="code">110103</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>تقنيات المساج للبشرة</td><td><span class="code">110214</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>العلاج الطبيعي لأمراض العظام والكسور</td><td><span class="code">172102</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>تقنيات معالجة الصور بالحاسوب</td><td><span class="code">421201</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>الذكاء الاصطناعي في العلوم المالية</td><td><span class="code">137214</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>أساسيات البرمجة باستخدام بايثون</td><td><span class="code">137107</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>مكساج الأفلام</td><td><span class="code">138106</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>تصميم ورسم أزياء بالحاسوب AI</td><td><span class="code">113104</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>التواصل العلاجي وأخلاقيات المهنة الطبية</td><td><span class="code">171211</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>أنظمة المنطق الرقمي</td><td><span class="code">422102</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>المحاسبة الإدارية</td><td><span class="code">420304</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>مبادئ الإحصاء</td><td><span class="code">410101</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>مبادئ حفر وطباعة</td><td><span class="code">134205</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  </table>
+</div>
+
+<!-- 23/05/2026 السبت -->
+<div class="day-group">
+  <div class="day-header"><span class="day-name">السبت</span><span class="day-date">23/05/2026</span><span class="day-count">10 مساقات</span></div>
+  <table><tr><th>المساق</th><th>رقم المساق</th><th>الوقت</th><th>الجلسة</th></tr>
+  <tr><td>أساسيات الحاسوب والبرمجة</td><td><span class="code">510110</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>علم التشريح ووظائف الأعضاء للعلاج الطبيعي</td><td><span class="code">172108</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>مختبر أنظمة تشغيل</td><td><span class="code">141209</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>استدراكي اللغة الانجليزية</td><td><span class="code">100100</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>تصميم داخلي 1</td><td><span class="code">124104</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>البروتوكول والإتكيت في العلاقات العامة</td><td><span class="code">144202</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>اللغة الانجليزية</td><td><span class="code">100103</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>الاستماع والمحادثة (2)</td><td><span class="code">144104</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>مهارات في اللغة الإنجليزية 1</td><td><span class="code">520101</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>مهارات في اللغة الإنجليزية 2</td><td><span class="code">520102</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  </table>
+</div>
+
+<!-- 24/05/2026 الأحد -->
+<div class="day-group">
+  <div class="day-header"><span class="day-name">الأحد</span><span class="day-date">24/05/2026</span><span class="day-count">20 مساقاً</span></div>
+  <table><tr><th>المساق</th><th>رقم المساق</th><th>الوقت</th><th>الجلسة</th></tr>
+  <tr><td>مبادئ الإحصاء</td><td><span class="code">137207</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>كتابة السيناريو</td><td><span class="code">138108</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>المحاسبة الحكومية</td><td><span class="code">420204</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>تجنيد الأموال وتمويل المشاريع</td><td><span class="code">144206</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>القراءة في اللغة الانجليزية</td><td><span class="code">144108</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>تمريض أطفال نظري</td><td><span class="code">171208</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>تكنولوجيا الطاقة المتجددة 2</td><td><span class="code">131114</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>تصميم جرافيك 2</td><td><span class="code">134202</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>تصوير ضوئي</td><td><span class="code">134108</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>الرسم باستخدام الحاسوب</td><td><span class="code">124201</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>مهارات عملية متخصصة 2</td><td><span class="code">110119</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>تقنيات قص الشعر ومعالجته</td><td><span class="code">110205</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>شبكات الحاسوب</td><td><span class="code">141102</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>إدارة المبيعات والبيع الشخصي</td><td><span class="code">143103</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>العلاج الكهربائي والفيزيائي</td><td><span class="code">172201</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>نظرية اللون</td><td><span class="code">421104</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>علم التشريح ووظائف الأعضاء (1)</td><td><span class="code">171102</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>الرسوم المتحركة ثلاثية الأبعاد (1)</td><td><span class="code">421302</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  </table>
+</div>
+
+<!-- 25/05/2026 الاثنين -->
+<div class="day-group">
+  <div class="day-header"><span class="day-name">الاثنين</span><span class="day-date">25/05/2026</span><span class="day-count">17 مساقاً</span></div>
+  <table><tr><th>المساق</th><th>رقم المساق</th><th>الوقت</th><th>الجلسة</th></tr>
+  <tr><td>تطبيقات محاسبية محوسبة 2</td><td><span class="code">137202</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>العلامة التجارية والهوية البصرية</td><td><span class="code">143108</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>تصميم الوسائط الإعلانية</td><td><span class="code">421204</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>برمجة الحاسوب</td><td><span class="code">410109</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>إدارة الفعاليات</td><td><span class="code">144204</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>تكنولوجيا البيئة الداخلية</td><td><span class="code">124204</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>تسويق الأزياء</td><td><span class="code">113108</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>علم التغذية للتمريض</td><td><span class="code">171104</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>مبادئ التصميم الجرافيكي</td><td><span class="code">134101</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>مقدمة في علم وظائف الأعضاء</td><td><span class="code">110203</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>إلكترونيات 1</td><td><span class="code">131102</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>مختبر شبكات حاسوب</td><td><span class="code">141211</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>مهارات رقمية</td><td><span class="code">100115</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>علم الأمراض الجلدية وعلاجها</td><td><span class="code">111102</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>الذكاء الاصطناعي في الأعمال</td><td><span class="code">410301</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>تطبيقات في التصميم الجرافيكي والمونتاج</td><td><span class="code">143206</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>الرسم الهندسي باستخدام الحاسوب</td><td><span class="code">131128</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  </table>
+</div>
+
+<!-- 31/05/2026 الأحد -->
+<div class="day-group">
+  <div class="day-header"><span class="day-name">الأحد</span><span class="day-date">31/05/2026</span><span class="day-count">11 مساقاً</span></div>
+  <table><tr><th>المساق</th><th>رقم المساق</th><th>الوقت</th><th>الجلسة</th></tr>
+  <tr><td>علم الجمال</td><td><span class="code">110114</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>مواضيع خاصة 1</td><td><span class="code">141205</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>أساسيات تمريض نظري (1)</td><td><span class="code">171101</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>علم الأدوية لطلبة علم التجميل</td><td><span class="code">111207</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>شبكات الحاسوب</td><td><span class="code">410106</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>علم الأمراض</td><td><span class="code">171800</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>حساب الكميات والمواصفات/الديكور</td><td><span class="code">124208</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>علم التشريح ووظائف الأعضاء (2)</td><td><span class="code">171203</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>مختبر تكنولوجيا الطاقة المتجددة 2</td><td><span class="code">131116</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>ريادة أعمال 2</td><td><span class="code">100107</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>ريادة أعمال</td><td><span class="code">100110</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  </table>
+</div>
+
+<!-- 01/06/2026 الاثنين -->
+<div class="day-group">
+  <div class="day-header"><span class="day-name">الاثنين</span><span class="day-date">01/06/2026</span><span class="day-count">10 مساقات</span></div>
+  <table><tr><th>المساق</th><th>رقم المساق</th><th>الوقت</th><th>الجلسة</th></tr>
+  <tr><td>تقنيات خياطة ملابس نسائية</td><td><span class="code">113110</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>إدارة مراكز التجميل وخدمة الزبائن</td><td><span class="code">110224</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>اللغة الإنجليزية في الفنادق والمطاعم</td><td><span class="code">120107</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>مصادر الالتزام</td><td><span class="code">145203</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>العلاج اليدوي والمساج</td><td><span class="code">172207</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>تقنيات المساج والتجميل</td><td><span class="code">110108</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>تفصيل وخياطة ملابس الأطفال</td><td><span class="code">113112</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>اللغة الانجليزية الطبية</td><td><span class="code">171109</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>مهارات العمل عن بعد</td><td><span class="code">124202</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>مصطلحات في البشرة والعناية الجلدية</td><td><span class="code">111108</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  </table>
+</div>
+
+<!-- 02/06/2026 الثلاثاء -->
+<div class="day-group">
+  <div class="day-header"><span class="day-name">الثلاثاء</span><span class="day-date">02/06/2026</span><span class="day-count">8 مساقات</span></div>
+  <table><tr><th>المساق</th><th>رقم المساق</th><th>الوقت</th><th>الجلسة</th></tr>
+  <tr><td>محاسبة تكاليف الطعام والشراب</td><td><span class="code">120205</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>تصميم بالحاسوب 4</td><td><span class="code">134206</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>مشاكل البشرة الشائعة</td><td><span class="code">111203</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>أساسيات تمريض 2 مختبر</td><td><span class="code">171107</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>إنشاء ماركة في عالم الأزياء</td><td><span class="code">113106</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>قانون الأراضي</td><td><span class="code">145102</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>الإعلان الرقمي</td><td><span class="code">143205</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  <tr><td>الثقافة الرياضية</td><td><span class="code">100201</span></td><td><span class="time">12:00 - 14:00</span></td><td><span class="s2">ثانية</span></td></tr>
+  </table>
+</div>
+
+<!-- 03/06/2026 الأربعاء -->
+<div class="day-group">
+  <div class="day-header"><span class="day-name">الأربعاء</span><span class="day-date">03/06/2026</span><span class="day-count">1 مساق</span></div>
+  <table><tr><th>المساق</th><th>رقم المساق</th><th>الوقت</th><th>الجلسة</th></tr>
+  <tr><td>مكافحة الفساد تحديات وحلول</td><td><span class="code">100208</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  </table>
+</div>
+
+<!-- 04/06/2026 الخميس -->
+<div class="day-group">
+  <div class="day-header"><span class="day-name">الخميس</span><span class="day-date">04/06/2026</span><span class="day-count">5 مساقات</span></div>
+  <table><tr><th>المساق</th><th>رقم المساق</th><th>الوقت</th><th>الجلسة</th></tr>
+  <tr><td>كيمياء عامة</td><td><span class="code">171200</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>أمن وحماية نظم المعلومات</td><td><span class="code">137213</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>قانون الإجراءات الجزائية</td><td><span class="code">145206</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>الاختراق الأخلاقي</td><td><span class="code">141104</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  <tr><td>لغات برمجة</td><td><span class="code">141110</span></td><td><span class="time">09:30 - 11:30</span></td><td><span class="s1">أولى</span></td></tr>
+  </table>
+</div>
+
+<div class="footer">الكلية الذكية الجامعية — برنامج الامتحانات النهائية 2025/2026</div>
+</div>
+</body>
+</html>
